@@ -10,14 +10,14 @@ Jorlan Duskryn, the lover she discarded due to his crippling injuries.
 ## Asha Vandree
 
 
-<kbd><img src="https://db4sgowjqfwig.cloudfront.net/images/5565452/Asha.jpg" width="200" height="350" alt="Asha." ></kbd>
+<kbd><img src="https://db4sgowjqfwig.cloudfront.net/images/5565452/Asha.jpg" width="200" height="200" alt="Asha." ></kbd>
 
 A junior drow priestess under Ilvara’s guidance.
 
 ## Shoor Vandree
 
 
-<kbd><img src="https://db4sgowjqfwig.cloudfront.net/campaigns/205385/assets/906726/Shoor.jpg?1538840950" width="200" height="350" alt="Shoor." ></kbd>
+<kbd><img src="https://db4sgowjqfwig.cloudfront.net/campaigns/205385/assets/906726/Shoor.jpg?1538840950" width="200" height="200" alt="Shoor." ></kbd>
 
 This drow elite warrior has assumed the role of Ilvara’s
 lieutenant and lover after the injuries suffered by his
@@ -31,7 +31,7 @@ globs, used to capture and restrain prisoners.
 ## Jorlan Duskryn
 
 
-<kbd><img src="https://www.scabard.com/user/bretappleby/image/Jorlan_Duskryn.jpg" width="200" height="350" alt="Jorlan." ></kbd>
+<kbd><img src="https://www.scabard.com/user/bretappleby/image/Jorlan_Duskryn.jpg" width="200" height="200" alt="Jorlan." ></kbd>
 
 Jorlan turned a talent for inflicting pain into skill as
 a warrior, and a certain roguish charm into a way to
