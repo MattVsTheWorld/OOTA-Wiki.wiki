@@ -18,7 +18,7 @@
 
 # The Silken Path
 
-<img src="https://db4sgowjqfwig.cloudfront.net/campaigns/232048/assets/1027878/Silken.jpg?1575834115" width=500 height=300>
+<img src="https://mdxnkl.files.wordpress.com/2015/03/wip0051.jpg" width=500 height=300>
 
 ***
 
@@ -30,12 +30,12 @@
 
 # Neverlight Grove
 
-<img src="https://user-images.githubusercontent.com/10181733/154696396-cac9aae7-f8c0-4847-830e-612b3f00680a.png" width=500 height=300>
+<img src="https://slyflourish.com/images/mushroom_city.jpg" width=500 height=300>
 
 ***
 
 # Blingdenstone
 
-<img src="https://user-images.githubusercontent.com/10181733/154696396-cac9aae7-f8c0-4847-830e-612b3f00680a.png" width=500 height=300>
+<img src="https://static.wikia.nocookie.net/travelogue/images/c/cf/Blingdenstone_01.jpg/revision/latest/scale-to-width-down/1000?cb=20170714015209" width=500 height=300>
 
 ***
