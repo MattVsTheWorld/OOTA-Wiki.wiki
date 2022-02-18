@@ -8,7 +8,7 @@
 # The Darklake
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/10181733/154696396-cac9aae7-f8c0-4847-830e-612b3f00680a.png" width=500 height=300>
+<img src="https://user-images.githubusercontent.com/10181733/154696396-cac9aae7-f8c0-4847-830e-612b3f00680a.png" width=600 height=300>
 </p>
 
 ***
