@@ -4,7 +4,7 @@
 > Status: :skull: Deceased (killed by the party)
 
 
-<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/7/7c/Buppido-5e.jpg/revision/latest/scale-to-width-down/640?cb=20170224151431" width="200" height="220" alt="Buppido." ></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/7/7c/Buppido-5e.jpg/revision/latest/scale-to-width-down/640?cb=20170224151431" width="150" height="170" alt="Buppido." ></kbd>
 
 A male **derro**, Buppido is surprisingly gregarious and talkative, demonstrating a keen mind and a disarming manner. 
 
@@ -18,7 +18,7 @@ Buppido eventually betrayed the party and ambushed them, but, contrary to his be
 
 > Status: :purple_heart: Alive (Optional: can be with the party or left somewhere)
 
-<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/16/Derendil-5e.jpg/revision/latest/scale-to-width-down/600?cb=20170224142759" width="200" height="220" alt="Prince Derendil." ></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/16/Derendil-5e.jpg/revision/latest/scale-to-width-down/600?cb=20170224142759" width="150" height="170" alt="Prince Derendil." ></kbd>
 
 This hulking **quaggoth** was the most menacing looking prisoner in the slave pens; quite strangely, however, he speaks as a quite urbane Elf.
 
@@ -52,19 +52,19 @@ A female shield **dwarf** scout, Eldeth was high spirited and proud of her herit
 
 > Status: :skull: Deceased (killed by the a demon during the initial escape)
 
-<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/1f/Ront-5e.jpg/revision/latest/scale-to-width-down/191?cb=20170224143821" width="180" height="220" alt="Ront."></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/1f/Ront-5e.jpg/revision/latest/scale-to-width-down/191?cb=20170224143821" width="140" height="180" alt="Ront."></kbd>
 
 ## Sarith Kzekarit
 
 > Status: :purple_heart: Alive (with the party)
 
-<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/e/ec/Sarith-5e.png/revision/latest/scale-to-width-down/210?cb=20170224144253" width="180" height="240" alt="Sarith Kzekarit."></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/e/ec/Sarith-5e.png/revision/latest/scale-to-width-down/210?cb=20170224144253" width="140" height="200" alt="Sarith Kzekarit."></kbd>
 
 ## Shuushar the Awakened
 
 > Status: :purple_heart: Alive (with the party)
 
-<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/8/8a/Shuushar-5e.png/revision/latest/scale-to-width-down/257?cb=20170224152307" width="180" height="200" alt="Shuushar the Woke."></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/8/8a/Shuushar-5e.png/revision/latest/scale-to-width-down/257?cb=20170224152307" width="140" height="160" alt="Shuushar the Woke."></kbd>
 
 ## Stool
 
@@ -76,4 +76,4 @@ A female shield **dwarf** scout, Eldeth was high spirited and proud of her herit
 
 > Status: :grey_question: Unknown (separated from the party by their own volition)
 
-<kbd><img src="https://static.wikia.nocookie.net/chk/images/f/fe/Topsy_and_Turvy.jpg/revision/latest/scale-to-width-down/736?cb=20180626023937" width="300" height="220" alt="Topsy and Turvy." ></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/chk/images/f/fe/Topsy_and_Turvy.jpg/revision/latest/scale-to-width-down/736?cb=20180626023937" width="250" height="150" alt="Topsy and Turvy." ></kbd>
