@@ -58,6 +58,10 @@ His behavior is unusual for the dour deep gnomes, and others of his kind (includ
 
 <kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/1f/Ront-5e.jpg/revision/latest/scale-to-width-down/191?cb=20170224143821" width="140" height="180" alt="Ront."></kbd>
 
+A male orc from the Iceshield tribe, Ront fled from the slaughter of a band of orcs at the hands of the dwarves, falling down a shaft and wandering in the Underdark before being captured by the drow. He’s ashamed of his cowardly act and knows that Gruumsh, the god of the orcs, is punishing him. Ront is mean, stupid, and hateful, and frequently engaged in threatening behavior and bullying toward the other prisoners. 
+
+Ront's cowardice ultimately cost him his life, as he was ripped apart by a demon during the party's initial escape.
+
 ## Sarith Kzekarit
 
 > Status: :purple_heart: Alive (with the party)
