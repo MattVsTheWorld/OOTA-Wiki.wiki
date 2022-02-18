@@ -6,7 +6,11 @@
 
 ## Prince Derendil
 
+<img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/16/Derendil-5e.jpg/revision/latest/scale-to-width-down/600?cb=20170224142759" width="200" height="220" alt="Prince Derendil." >
+
 ## Eldeth Feldrun
+
+<img src="https://static.wikia.nocookie.net/forgottenrealms/images/2/24/Eldeth-5e.jpg/revision/latest/scale-to-width-down/205?cb=20170224133508" width="200" height="220" alt="Eldeth Feldrun." >
 
 ## Jimjar
 
