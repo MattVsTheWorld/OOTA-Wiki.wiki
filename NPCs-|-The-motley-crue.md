@@ -38,6 +38,10 @@ quaggoth form.
 
 <kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/2/24/Eldeth-5e.jpg/revision/latest/scale-to-width-down/205?cb=20170224133508" width="200" height="220" alt="Eldeth Feldrun." ></kbd>
 
+A female shield **dwarf** scout, Eldeth was high spirited and proud of her heritage. She suggested Gauntlgrym as a destination to escape from the Underdark, but her adventure was cut short by the demons that attacked the party during their initial escape.
+
+`There is an optional side quest for this character!`
+
 ## Jimjar
 
 > :purple_heart: Alive (with the party)
@@ -48,7 +52,7 @@ quaggoth form.
 
 > Status: :skull: Deceased (killed by the a demon during the initial escape)
 
-<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/1f/Ront-5e.jpg/revision/latest/scale-to-width-down/191?cb=20170224143821" width="200" height="220" alt="Ront."></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/1f/Ront-5e.jpg/revision/latest/scale-to-width-down/191?cb=20170224143821" width="180" height="220" alt="Ront."></kbd>
 
 ## Sarith Kzekarit
 
