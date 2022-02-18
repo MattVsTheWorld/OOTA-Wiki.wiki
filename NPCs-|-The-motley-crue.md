@@ -68,6 +68,10 @@ A female shield **dwarf** scout, Eldeth was high spirited and proud of her herit
 
 > Status: :purple_heart: Alive (with the party)
 
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/5/50/Stool.png/revision/latest/scale-to-width-down/259?cb=20160922190210" width="100" height="100" alt="Small boy stool." ></kbd>
+
 ## Topsy and Turvy
 
 > Status: :grey_question: Unknown (separated from the party by their own volition)
+
+<kbd><img src="https://static.wikia.nocookie.net/chk/images/f/fe/Topsy_and_Turvy.jpg/revision/latest/scale-to-width-down/736?cb=20180626023937" width="200" height="220" alt="Topsy and Turvy." ></kbd>
