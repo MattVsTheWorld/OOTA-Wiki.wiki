@@ -1,4 +1,5 @@
 # Velkynvelve’s Slave Pen
+
 <p align="center">
 <img src="http://cs633819.vk.me/v633819968/b9fb/QcVChW6Gnjk.jpg" width=500 height=300> 
 </p>
@@ -6,36 +7,47 @@
 
 # The Darklake
 
+<p align="center">
 <img src="https://user-images.githubusercontent.com/10181733/154696396-cac9aae7-f8c0-4847-830e-612b3f00680a.png" width=500 height=300>
+</p>
 
 ***
 
 # Sloobludop
 
+<p align="center">
 <img src="https://www.worldanvil.com/media/cache/cover/uploads/images/b05e3d58eebe36b9fff2e2b0e0136290.jpg" width=500 height=300>
+</p>
 
 ***
 
 # The Silken Path
 
+<p align="center">
 <img src="https://mdxnkl.files.wordpress.com/2015/03/wip0051.jpg" width=500 height=300>
+</p>
 
 ***
 
 # Gracklstugh
 
+<p align="center">
 <img src="https://user-images.githubusercontent.com/10181733/154696350-02cd435e-574f-4419-93b5-d18ded946eba.png" width=500 height=300>
+</p>
 
 ***
 
 # Neverlight Grove
 
-<img src="https://slyflourish.com/images/mushroom_city.jpg" width=500 height=300>
+<p align="center">
+<img src="https://slyflourish.com/images/mushroom_city.jpg" width=700 height=300>
+</p>
 
 ***
 
 # Blingdenstone
 
+<p align="center">
 <img src="https://static.wikia.nocookie.net/travelogue/images/c/cf/Blingdenstone_01.jpg/revision/latest/scale-to-width-down/1000?cb=20170714015209" width=500 height=300>
-
+</p>
 ***
