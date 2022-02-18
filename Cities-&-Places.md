@@ -26,7 +26,7 @@
 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/10181733/154769110-55641067-be52-4441-bb73-e21b44d3268e.png" width=500 height=300>
+<img src="https://user-images.githubusercontent.com/10181733/154769110-55641067-be52-4441-bb73-e21b44d3268e.png" width=700 height=300>
 </p>
 
 ***
