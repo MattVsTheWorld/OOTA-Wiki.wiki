@@ -21,10 +21,12 @@ This hulking **quaggoth** was the most menacing looking prisoner in the slave pe
 He has revealed to the party that he is not, in fact, a quaggoth, but a gold elf prince polymorphed into quaggoth form by a
 curse. He claims to be Prince Derendil of the kingdom of Nelrindenvane in the High Forest. His crown was usurped by the evil wizard Terrestor, who trapped him in this form and exiled him from his people.
 
-Although Derendil behaves like the high-born prince he believes himself to be, he responds to stress -- and
+Although Derendil behaves like the high-born prince he claims to be, he responds to stress -- and
 particularly threats -- quaggoth: violently tearing foes limb from limb and rending their flesh with sharp
 claws and teeth.  Derendil laments that he is slowly but surely losing himself to the savagery of his
 quaggoth form.
+
+`Roll!`
 
 ## Eldeth Feldrun
 
