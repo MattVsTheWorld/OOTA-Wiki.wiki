@@ -52,7 +52,7 @@ quaggoth form.
 
 > :purple_heart: Alive (with the party)
 
-<img src="https://static.wikia.nocookie.net/forgottenrealms/images/e/ec/Sarith-5e.png/revision/latest/scale-to-width-down/210?cb=20170224144253" width="200" height="240" alt="Sarith Kzekarit.">
+<img src="https://static.wikia.nocookie.net/forgottenrealms/images/e/ec/Sarith-5e.png/revision/latest/scale-to-width-down/210?cb=20170224144253" width="180" height="240" alt="Sarith Kzekarit.">
 
 ## Shuushar the Awakened
 
