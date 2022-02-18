@@ -11,6 +11,8 @@
 ***
 # Sloobludop
 
+![image](https://www.worldanvil.com/media/cache/cover/uploads/images/b05e3d58eebe36b9fff2e2b0e0136290.jpg)
+
 ***
 
 # The Silken Path
