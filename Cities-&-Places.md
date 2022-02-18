@@ -40,7 +40,7 @@
 # Neverlight Grove
 
 <p align="center">
-<img src="https://slyflourish.com/images/mushroom_city.jpg" width=700 height=300>
+<img src="https://slyflourish.com/images/mushroom_city.jpg" width=800 height=300>
 </p>
 
 ***
@@ -48,6 +48,6 @@
 # Blingdenstone
 
 <p align="center">
-<img src="https://static.wikia.nocookie.net/travelogue/images/c/cf/Blingdenstone_01.jpg/revision/latest/scale-to-width-down/1000?cb=20170714015209" width=500 height=300>
+<img src="https://static.wikia.nocookie.net/travelogue/images/c/cf/Blingdenstone_01.jpg/revision/latest/scale-to-width-down/1000?cb=20170714015209" width=600 height=300>
 </p>
 ***
