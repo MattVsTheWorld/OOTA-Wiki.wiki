@@ -14,6 +14,8 @@ Buppido eventually betrayed the party and ambushed them, but, contrary to his be
 
 ## Prince Derendil
 
+> :purple_heart: Alive (Optional: can be with the party or left somewhere)
+
 <img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/16/Derendil-5e.jpg/revision/latest/scale-to-width-down/600?cb=20170224142759" width="200" height="220" alt="Prince Derendil." >
 
 This hulking **quaggoth** was the most menacing looking prisoner in the slave pens; quite strangely, however, he speaks as a quite urbane Elf.
@@ -26,7 +28,7 @@ particularly threats -- quaggoth: violently tearing foes limb from limb and rend
 claws and teeth.  Derendil laments that he is slowly but surely losing himself to the savagery of his
 quaggoth form.
 
-`Roll!`
+`You may find more information about this NPC with a roll!`
 
 ## Eldeth Feldrun
 
@@ -47,7 +49,6 @@ quaggoth form.
 ## Shuushar the Awakened
 
 > :purple_heart: Alive (with the party)
-
 
 ## Stool
 
