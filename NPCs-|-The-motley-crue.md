@@ -48,6 +48,10 @@ A female shield **dwarf** scout, Eldeth was high spirited and proud of her herit
 
 <kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/4/46/Jimjar.png/revision/latest/scale-to-width-down/255?cb=20160922184545" width="150" height="170" alt="Jimjar."></kbd>
 
+A male **deep gnome** spy, Jimjar is a feckless rogue with a devil-may-care attitude, a fondness for coin, and an obsession with betting on virtually anything and everything. He regularly offers party members bets on things. He sometimes uses betting to goad others into doing things, but he also finds it difficult to refuse a wager. 
+
+His behavior is unusual for the dour deep gnomes, and others of his kind (including Topsy and Turvy) find Jimjar annoying at best, and unstable and potentially mad at worst. Jimjar is always true to his word, and he manages to keep exact track of his debits and credits in his head, paying up on his bets (or demanding payment) as soon as possible.
+
 ## Ront
 
 > Status: :skull: Deceased (killed by the a demon during the initial escape)
