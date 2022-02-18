@@ -64,7 +64,7 @@ A female shield **dwarf** scout, Eldeth was high spirited and proud of her herit
 
 > Status: :purple_heart: Alive (with the party)
 
-<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/8/8a/Shuushar-5e.png/revision/latest/scale-to-width-down/257?cb=20170224152307" width="180" height="240" alt="Shuushar the Woke."></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/8/8a/Shuushar-5e.png/revision/latest/scale-to-width-down/257?cb=20170224152307" width="180" height="200" alt="Shuushar the Woke."></kbd>
 
 ## Stool
 
