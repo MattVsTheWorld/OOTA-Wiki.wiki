@@ -7,19 +7,7 @@ Jorlan Duskryn, the lover she discarded due to his crippling injuries.
 
 ## Asha Vandree
 
-A junior drow priestess under Ilvara’s guidance, Asha initially considered Ilvara an example to emulate. That changed after she saw how Ilvara treated Jorlan Duskryn, a seasoned drow warrior who was the
-commander’s lover up until he was badly wounded.
-Ilvara discarded Jorlan without a second thought,
-showing Asha the foolishness of expecting any reward
-for loyalty.
-Asha is ambitious enough to know she could assume
-command of the outpost if anything was to happen to
-Ilvara, but not courageous enough to challenge her
-superior openly. She also knows that she would have to
-impress her superiors in the City of Spiders for any such
-field promotion to become permanent. As such, Asha
-moves cautiously, fanning the fires of Jorlan’s hatred
-while keeping her own hands clean of any plotting
+A junior drow priestess under Ilvara’s guidance.
 
 ## Shoor Vandree
 
@@ -27,16 +15,10 @@ This drow elite warrior has assumed the role of Ilvara’s
 lieutenant and lover after the injuries suffered by his
 predecessor, Jorlan Duskryn. Shoor is relatively young
 and quite arrogant for a drow male, proud of his abilities
-and accomplishments. He is still flush with his success
-in winning the favor of Ilvara and advancing his position
-Twithin the outpost, which shows in his swagger and
-the way he lords it over every other male in Velkynvelve,
-particularly Jorlan. Still insecure in his position, Shoor
-feels the need to demonstrate his skill and effectiveness
-to his mistress and to find ways to please her.
+and accomplishments. 
+
 As Ilvara’s lieutenant, Shoor carries a wand of viscid
-globs (see appendix B), which once belonged to Jorlan
-and is used to capture and restrain prisoners.
+globs, used to capture and restrain prisoners.
 
 ## Jorlan Duskryn
 
@@ -55,20 +37,7 @@ by the ooze’s acid. With his once-handsome face
 melted and scarred, and his sword hand twisted and
 missing two fingers, Jorlan was no longer the warrior
 he once was.
-Ilvara relieved Jorlan of duty during his recuperation,
-replacing him with the young bravo Shoor Vandree.
-When she then took Shoor to her bed, Jorlan realized
-his recovery would never be sufficient to regain what
-he had lost. His heartbreak and loss has since become
+
+His heartbreak and loss has since become
 a virulent hatred for Ilvara and Shoor that slowly eats
-at him. Jorlan finds the idea of suicide or reckless self-
-destruction beneath him, however—unless he can find a
-way to take Ilvara and her new lover with him.
-Jorlan knows full well that the sympathy the priestess
-Asha shows him is an attempt to manipulate him. But
-he’s willing to play along for the time being, hoping to
-draw Asha closer and potentially use her against Ilvara
-when the time is right.
-Because of his injuries, Jorlan has disadvantage
-on attack rolls, Dexterity checks, and Dexterity
-saving throws.
+at him. 
