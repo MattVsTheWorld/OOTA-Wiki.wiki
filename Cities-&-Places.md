@@ -1,6 +1,6 @@
 # Velkynvelve’s Slave Pen
 
-<img src="http://cs633819.vk.me/v633819968/b9fb/QcVChW6Gnjk.jpg" width=500 height=300>
+<img src="http://cs633819.vk.me/v633819968/b9fb/QcVChW6Gnjk.jpg" width=500 height=300 class="center"> 
 
 ***
 
