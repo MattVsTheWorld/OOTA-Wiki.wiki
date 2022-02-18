@@ -18,7 +18,7 @@ Buppido eventually betrayed the party and ambushed them, but, contrary to his be
 
 > :purple_heart: Alive (Optional: can be with the party or left somewhere)
 
-<img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/16/Derendil-5e.jpg/revision/latest/scale-to-width-down/600?cb=20170224142759" width="200" height="220" alt="Prince Derendil." >
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/16/Derendil-5e.jpg/revision/latest/scale-to-width-down/600?cb=20170224142759" width="200" height="220" alt="Prince Derendil." ></kbd>
 
 This hulking **quaggoth** was the most menacing looking prisoner in the slave pens; quite strangely, however, he speaks as a quite urbane Elf.
 
@@ -36,25 +36,25 @@ quaggoth form.
 
 > Status: :skull: Deceased (killed by the a demon during the initial escape)
 
-<img src="https://static.wikia.nocookie.net/forgottenrealms/images/2/24/Eldeth-5e.jpg/revision/latest/scale-to-width-down/205?cb=20170224133508" width="200" height="220" alt="Eldeth Feldrun." >
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/2/24/Eldeth-5e.jpg/revision/latest/scale-to-width-down/205?cb=20170224133508" width="200" height="220" alt="Eldeth Feldrun." ></kbd>
 
 ## Jimjar
 
 > :purple_heart: Alive (with the party)
 
-<img src="https://static.wikia.nocookie.net/forgottenrealms/images/4/46/Jimjar.png/revision/latest/scale-to-width-down/255?cb=20160922184545" width="200" height="220" alt="Jimjar.">
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/4/46/Jimjar.png/revision/latest/scale-to-width-down/255?cb=20160922184545" width="200" height="220" alt="Jimjar."></kbd>
 
 ## Ront
 
 > Status: :skull: Deceased (killed by the a demon during the initial escape)
 
-<img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/1f/Ront-5e.jpg/revision/latest/scale-to-width-down/191?cb=20170224143821" width="200" height="220" alt="Ront.">
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/1f/Ront-5e.jpg/revision/latest/scale-to-width-down/191?cb=20170224143821" width="200" height="220" alt="Ront."></kbd>
 
 ## Sarith Kzekarit
 
 > :purple_heart: Alive (with the party)
 
-<img src="https://static.wikia.nocookie.net/forgottenrealms/images/e/ec/Sarith-5e.png/revision/latest/scale-to-width-down/210?cb=20170224144253" width="180" height="240" alt="Sarith Kzekarit.">
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/e/ec/Sarith-5e.png/revision/latest/scale-to-width-down/210?cb=20170224144253" width="180" height="240" alt="Sarith Kzekarit."></kbd>
 
 ## Shuushar the Awakened
 
