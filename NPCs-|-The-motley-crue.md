@@ -4,7 +4,7 @@
 
 <img src="https://static.wikia.nocookie.net/forgottenrealms/images/7/7c/Buppido-5e.jpg/revision/latest/scale-to-width-down/640?cb=20170224151431" width="200" height="220" alt="Buppido." >
 
-A male derro, Buppido is surprisingly gregarious and talkative, demonstrating a keen mind and a disarming manner. 
+A male **derro**, Buppido is surprisingly gregarious and talkative, demonstrating a keen mind and a disarming manner. 
 
 This pleasant facade concealed the soul of an insane killer. Buppido secretly believed he was the living incarnation of the derro god Diinkarazan -- an avatar of murder offering bloody sacrifices to create a path of carnage through the Underdark for his people to follow to glory.
 
@@ -15,6 +15,16 @@ Buppido eventually betrayed the party and ambushed them, but, contrary to his be
 ## Prince Derendil
 
 <img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/16/Derendil-5e.jpg/revision/latest/scale-to-width-down/600?cb=20170224142759" width="200" height="220" alt="Prince Derendil." >
+
+This hulking **quaggoth** was the most menacing looking prisoner in the slave pens; quite strangely, however, he speaks as a quite urbane Elf.
+
+He has revealed to the party that he is not, in fact, a quaggoth, but a gold elf prince polymorphed into quaggoth form by a
+curse. He claims to be Prince Derendil of the kingdom of Nelrindenvane in the High Forest. His crown was usurped by the evil wizard Terrestor, who trapped him in this form and exiled him from his people.
+
+Although Derendil behaves like the high-born prince he believes himself to be, he responds to stress -- and
+particularly threats -- quaggoth: violently tearing foes limb from limb and rending their flesh with sharp
+claws and teeth.  Derendil laments that he is slowly but surely losing himself to the savagery of his
+quaggoth form.
 
 ## Eldeth Feldrun
 
