@@ -3,6 +3,7 @@
 <p align="center">
 <img src="http://cs633819.vk.me/v633819968/b9fb/QcVChW6Gnjk.jpg" width=500 height=300> 
 </p>
+
 ***
 
 # The Darklake
@@ -52,4 +53,3 @@
 <p align="center">
 <img src="https://static.wikia.nocookie.net/travelogue/images/c/cf/Blingdenstone_01.jpg/revision/latest/scale-to-width-down/1000?cb=20170714015209" width=700 height=300>
 </p>
-***
