@@ -38,6 +38,12 @@
 <img src="https://user-images.githubusercontent.com/10181733/154696350-02cd435e-574f-4419-93b5-d18ded946eba.png" width=500 height=300>
 </p>
 
+Gracklstugh, also known as the City of Blades, is a duergar city, and one of the major bastions of civilization in the Underdark. Visitors are greeted by hot and acrid air, followed by the angry red glare of the eternally burning smelters fueling the city's metal works, its clanging heart, and the forges kept alive by the flames of Themberchaud, the red dragon that holds the title of Wyrmsmith.
+
+
+
+ 
+
 ***
 
 # Neverlight Grove
@@ -46,6 +52,8 @@
 <img src="https://slyflourish.com/images/mushroom_city.jpg" width=800 height=300>
 </p>
 
+Neverlight Grove is the house of the myconids, and stool. Stool has promised refuge and safe passage from its people.
+
 ***
 
 # Blingdenstone
@@ -53,3 +61,5 @@
 <p align="center">
 <img src="https://static.wikia.nocookie.net/travelogue/images/c/cf/Blingdenstone_01.jpg/revision/latest/scale-to-width-down/1000?cb=20170714015209" width=700 height=300>
 </p>
+
+The party has not been here yet (as a group). Topsy and Turvy originated from here, but seemed to not want to return.
