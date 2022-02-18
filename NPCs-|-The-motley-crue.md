@@ -74,4 +74,4 @@ A female shield **dwarf** scout, Eldeth was high spirited and proud of her herit
 
 > Status: :grey_question: Unknown (separated from the party by their own volition)
 
-<kbd><img src="https://static.wikia.nocookie.net/chk/images/f/fe/Topsy_and_Turvy.jpg/revision/latest/scale-to-width-down/736?cb=20180626023937" width="200" height="220" alt="Topsy and Turvy." ></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/chk/images/f/fe/Topsy_and_Turvy.jpg/revision/latest/scale-to-width-down/736?cb=20180626023937" width="300" height="220" alt="Topsy and Turvy." ></kbd>
