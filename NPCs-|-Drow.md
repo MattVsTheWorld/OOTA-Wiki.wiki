@@ -17,7 +17,7 @@ A junior drow priestess under Ilvara’s guidance.
 ## Shoor Vandree
 
 
-<kbd><img src="https://db4sgowjqfwig.cloudfront.net/campaigns/205385/assets/906726/Shoor.jpg?1538840950" width="200" height="250" alt="Shoor." ></kbd>
+<kbd><img src="https://db4sgowjqfwig.cloudfront.net/campaigns/205385/assets/906726/Shoor.jpg?1538840950" width="200" height="300" alt="Shoor." ></kbd>
 
 This drow elite warrior has assumed the role of Ilvara’s
 lieutenant and lover after the injuries suffered by his
