@@ -16,7 +16,7 @@ Buppido eventually betrayed the party and ambushed them, but, contrary to his be
 
 ## Prince Derendil
 
-> :purple_heart: Alive (Optional: can be with the party or left somewhere)
+> Status: :purple_heart: Alive (Optional: can be with the party or left somewhere)
 
 <kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/16/Derendil-5e.jpg/revision/latest/scale-to-width-down/600?cb=20170224142759" width="200" height="220" alt="Prince Derendil." ></kbd>
 
@@ -44,7 +44,7 @@ A female shield **dwarf** scout, Eldeth was high spirited and proud of her herit
 
 ## Jimjar
 
-> :purple_heart: Alive (with the party)
+> Status: :purple_heart: Alive (with the party)
 
 <kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/4/46/Jimjar.png/revision/latest/scale-to-width-down/255?cb=20160922184545" width="200" height="220" alt="Jimjar."></kbd>
 
@@ -56,17 +56,17 @@ A female shield **dwarf** scout, Eldeth was high spirited and proud of her herit
 
 ## Sarith Kzekarit
 
-> :purple_heart: Alive (with the party)
+> Status: :purple_heart: Alive (with the party)
 
 <kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/e/ec/Sarith-5e.png/revision/latest/scale-to-width-down/210?cb=20170224144253" width="180" height="240" alt="Sarith Kzekarit."></kbd>
 
 ## Shuushar the Awakened
 
-> :purple_heart: Alive (with the party)
+> Status: :purple_heart: Alive (with the party)
 
 ## Stool
 
-> :purple_heart: Alive (with the party)
+> Status: :purple_heart: Alive (with the party)
 
 ## Topsy and Turvy
 
