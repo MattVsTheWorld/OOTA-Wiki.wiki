@@ -46,7 +46,7 @@ A female shield **dwarf** scout, Eldeth was high spirited and proud of her herit
 
 > Status: :purple_heart: Alive (with the party)
 
-<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/4/46/Jimjar.png/revision/latest/scale-to-width-down/255?cb=20160922184545" width="200" height="220" alt="Jimjar."></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/4/46/Jimjar.png/revision/latest/scale-to-width-down/255?cb=20160922184545" width="150" height="170" alt="Jimjar."></kbd>
 
 ## Ront
 
