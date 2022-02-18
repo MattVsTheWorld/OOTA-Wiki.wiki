@@ -1,1 +1,0 @@
-<img src="https://static.wikia.nocookie.net/forgottenrealms/images/8/8b/Underdark_Forest_AFR.jpg/revision/latest/scale-to-width-down/1000?cb=20210702065939">
