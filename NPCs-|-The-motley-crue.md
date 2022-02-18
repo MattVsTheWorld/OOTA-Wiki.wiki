@@ -8,7 +8,7 @@ A male derro, Buppido is surprisingly gregarious and talkative, demonstrating a 
 
 This pleasant facade concealed the soul of an insane killer. Buppido secretly believed he was the living incarnation of the derro god Diinkarazan -- an avatar of murder offering bloody sacrifices to create a path of carnage through the Underdark for his people to follow to glory.
 
-Though he was quite mad, he was cunning and capable of hiding his true nature to serve his own ends. Because he believed he is a god, he was convinced that he could not be killed (or at least that the death of his mortal form meant nothing to him), so he was completely fearless.
+Though he was quite mad, he was cunning and capable of hiding his true nature to serve his own ends. Because he believed to be a god, he was convinced that he could not be killed (or at least that the death of his mortal form meant nothing to him), so he was completely fearless.
 
 Buppido eventually betrayed the party and ambushed them, but, contrary to his belief, he was far from immortal.
 
