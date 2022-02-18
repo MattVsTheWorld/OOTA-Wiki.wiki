@@ -12,7 +12,7 @@ Jorlan Duskryn, the lover she discarded due to his crippling injuries.
 
 <kbd><img src="https://db4sgowjqfwig.cloudfront.net/images/5565452/Asha.jpg" width="200" height="250" alt="Asha." ></kbd>
 
-A junior drow priestess under Ilvara’s guidance.
+A junior drow priestess under Ilvara’s guidance. She once respected and admired Ilvara, but that quickly changed when she saw how quickly she dispatched Jorlan Duskryn. Though her admiration has turned to contempt, she knows her place in the chain of command.
 
 ## Shoor Vandree
 
