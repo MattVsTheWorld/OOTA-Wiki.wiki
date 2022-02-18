@@ -38,6 +38,8 @@ quaggoth form.
 
 ## Jimjar
 
+> :purple_heart: Alive (with the party)
+
 <img src="https://static.wikia.nocookie.net/forgottenrealms/images/4/46/Jimjar.png/revision/latest/scale-to-width-down/255?cb=20160922184545" width="200" height="220" alt="Jimjar.">
 
 ## Ront
@@ -49,6 +51,8 @@ quaggoth form.
 ## Sarith Kzekarit
 
 > :purple_heart: Alive (with the party)
+
+<img src="https://static.wikia.nocookie.net/forgottenrealms/images/e/ec/Sarith-5e.png/revision/latest/scale-to-width-down/210?cb=20170224144253" width="200" height="220" alt="Sarith Kzekarit.">
 
 ## Shuushar the Awakened
 
