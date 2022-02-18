@@ -4,7 +4,7 @@
 > Status: :skull: Deceased (killed by the party)
 
 
-<p float="left"><kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/7/7c/Buppido-5e.jpg/revision/latest/scale-to-width-down/640?cb=20170224151431" width="150" height="170" alt="Buppido." ></kbd> </p>
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/7/7c/Buppido-5e.jpg/revision/latest/scale-to-width-down/640?cb=20170224151431" width="150" height="170" alt="Buppido." ></kbd>
 
 A male **derro**, Buppido is surprisingly gregarious and talkative, demonstrating a keen mind and a disarming manner. 
 
