@@ -36,7 +36,7 @@ quaggoth form.
 
 > Status: :skull: Deceased (killed by the a demon during the initial escape)
 
-<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/2/24/Eldeth-5e.jpg/revision/latest/scale-to-width-down/205?cb=20170224133508" width="200" height="220" alt="Eldeth Feldrun." ></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/2/24/Eldeth-5e.jpg/revision/latest/scale-to-width-down/205?cb=20170224133508" width="150" height="170" alt="Eldeth Feldrun." ></kbd>
 
 A female shield **dwarf** scout, Eldeth was high spirited and proud of her heritage. She suggested Gauntlgrym as a destination to escape from the Underdark, but her adventure was cut short by the demons that attacked the party during their initial escape.
 
@@ -63,6 +63,8 @@ A female shield **dwarf** scout, Eldeth was high spirited and proud of her herit
 ## Shuushar the Awakened
 
 > Status: :purple_heart: Alive (with the party)
+
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/8/8a/Shuushar-5e.png/revision/latest/scale-to-width-down/257?cb=20170224152307" width="180" height="240" alt="Shuushar the Woke."></kbd>
 
 ## Stool
 
