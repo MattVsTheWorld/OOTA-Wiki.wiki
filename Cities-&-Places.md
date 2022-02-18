@@ -16,7 +16,8 @@
 # Sloobludop
 
 <p align="center">
-<img src="https://www.worldanvil.com/media/cache/cover/uploads/images/b05e3d58eebe36b9fff2e2b0e0136290.jpg" width=500 height=300>
+
+<img src="https://user-images.githubusercontent.com/10181733/154768943-96f33c18-3a49-434e-a62c-7b97b5a8e044.png" width=300 height=300>
 </p>
 
 ***
