@@ -58,7 +58,7 @@ His behavior is unusual for the dour deep gnomes, and others of his kind (includ
 
 <kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/1f/Ront-5e.jpg/revision/latest/scale-to-width-down/191?cb=20170224143821" width="140" height="180" alt="Ront."></kbd>
 
-A male orc from the Iceshield tribe, Ront fled from the slaughter of a band of orcs at the hands of the dwarves, falling down a shaft and wandering in the Underdark before being captured by the drow. He’s ashamed of his cowardly act and knows that Gruumsh, the god of the orcs, is punishing him. Ront is mean, stupid, and hateful, and frequently engaged in threatening behavior and bullying toward the other prisoners. 
+A male **orc** from the Iceshield tribe, Ront fled from the slaughter of a band of orcs at the hands of the dwarves, falling down a shaft and wandering in the Underdark before being captured by the drow. He’s ashamed of his cowardly act and knows that Gruumsh, the god of the orcs, is punishing him. Ront is mean, stupid, and hateful, and frequently engaged in threatening behavior and bullying toward the other prisoners. 
 
 Ront's cowardice ultimately cost him his life, as he was ripped apart by a demon during the party's initial escape.
 
@@ -68,11 +68,18 @@ Ront's cowardice ultimately cost him his life, as he was ripped apart by a demon
 
 <kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/e/ec/Sarith-5e.png/revision/latest/scale-to-width-down/210?cb=20170224144253" width="140" height="200" alt="Sarith Kzekarit."></kbd>
 
+A male drow, Sarith is sullen and keeps to himself. He was initially disgraced by his imprisonment, but seemed resigned to his fate, since there
+was not anything he could do about it. Sarith had been accused of murdering one of his fellow drow warriors in a fit of madness, but he has no memory of it. He varies between believing the whole thing is a setup to discredit and destroy him, and fearing that it is all true.
+
 ## Shuushar the Awakened
 
 > Status: :purple_heart: Alive (with the party)
 
 <kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/8/8a/Shuushar-5e.png/revision/latest/scale-to-width-down/257?cb=20170224152307" width="140" height="160" alt="Shuushar the Woke."></kbd>
+
+A **kuo-toa**, Shuushar is likely to be one of the more unusual creatures any of the adventurers have met. The aquatic hermit is a calm and peaceful presence. He is aware of his people’s well-deserved reputation for madness, and claims to have spent a lifetime in contemplation and solitary meditation to overcome that legacy. He appears to have been successful, exuding an aura of enlightened balance. Shuushar was even calm and accepting of his imprisonment, merely saying that it is what it is, and who can say what end it might eventually lead toward?
+
+The kuo-toa hermit is a complete pacifist. He doesn’t fight or cause harm to any other creature, even refusing to defend himself or others.
 
 ## Stool
 
@@ -80,8 +87,15 @@ Ront's cowardice ultimately cost him his life, as he was ripped apart by a demon
 
 <kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/5/50/Stool.png/revision/latest/scale-to-width-down/259?cb=20160922190210" width="80" height="100" alt="Small boy stool." ></kbd>
 
+Stool is a myconid sprout captured by Sarith Kzekarit. Stool is lonely and frightened, wanting only to return to its home in Neverlight Grove. Stool offered to guide the party to its home, promising them sanctuary with its folk.
+
+Stool uses rapport spores to establish telepathic communication with other creatures, and it does so to communicate with characters who are kind and friendly toward it.
+
 ## Topsy and Turvy
 
 > Status: :grey_question: Unknown (separated from the party by their own volition)
 
 <kbd><img src="https://static.wikia.nocookie.net/chk/images/f/fe/Topsy_and_Turvy.jpg/revision/latest/scale-to-width-down/736?cb=20180626023937" width="250" height="150" alt="Topsy and Turvy." ></kbd>
+
+Twin **deep gnomes**, Topsy and her brother Turvy are originally from Blingdenstone in the Underdark. They were captured by the drow while out gathering
+mushrooms in the tunnels near their home. Like most other svirfneblin, Topsy has a stringy mop of hair while Turvy only has a few tufts of hair atop his otherwise bald head. Topsy is by far the more social of the two. Turvy constantly mumbles and mutters darkly, with Topsy repeating or translating what her brother says.
