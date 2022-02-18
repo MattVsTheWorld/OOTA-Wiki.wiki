@@ -6,7 +6,7 @@
 
 # The Darklake
 
-![image](https://user-images.githubusercontent.com/10181733/154696396-cac9aae7-f8c0-4847-830e-612b3f00680a.png)
+<img src="https://user-images.githubusercontent.com/10181733/154696396-cac9aae7-f8c0-4847-830e-612b3f00680a.png" width=500 height=300>
 
 ***
 # Sloobludop
