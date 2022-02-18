@@ -26,7 +26,7 @@
 
 
 <p align="center">
-<img src="https://www.pinterest.it/offsite/?token=606-396&url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F81%2F5b%2F5a%2F815b5a7c0d35ac35f9a32add14f7d407.jpg&pin=738871882592277104&client_tracking_params=CwABAAAAEDE0MzkwMDEwNzY1NjYwNDYA&aux_data=%7B%7D" width=500 height=300>
+<img src="https://user-images.githubusercontent.com/10181733/154769110-55641067-be52-4441-bb73-e21b44d3268e.png" width=500 height=300>
 </p>
 
 ***
