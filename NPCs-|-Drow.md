@@ -1,6 +1,6 @@
 ## Ilvara Mizzrym
 
-<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/5/58/Ilvara-5e.jpg/revision/latest/scale-to-width-down/557?cb=20190303200735" width="200" height="350" alt="Buppido." ></kbd>
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/5/58/Ilvara-5e.jpg/revision/latest/scale-to-width-down/557?cb=20190303200735" width="200" height="350" alt="Ilvara." ></kbd>
 
 The commander of Velkynvelve is an ambitious drow priestess looking to rise in the esteem of Lolth and her house. She considers command of a mere outpost a stepping stone in her ascension. The posting is beneath her, and she treats both it and her prisoners with contempt. But she also knows the posting is temporary, and she intends to wring every advantage from it in the meantime.
 A member of a drow house with a long history as slavers, Ilvara is a cruel mistress who enjoys taunting and tormenting enemies and underlings alike. In
@@ -9,9 +9,15 @@ Jorlan Duskryn, the lover she discarded due to his crippling injuries.
 
 ## Asha Vandree
 
+
+<kbd><img src="https://db4sgowjqfwig.cloudfront.net/images/5565452/Asha.jpg" width="200" height="350" alt="Asha." ></kbd>
+
 A junior drow priestess under Ilvara’s guidance.
 
 ## Shoor Vandree
+
+
+<kbd><img src="https://db4sgowjqfwig.cloudfront.net/campaigns/205385/assets/906726/Shoor.jpg?1538840950" width="200" height="350" alt="Shoor." ></kbd>
 
 This drow elite warrior has assumed the role of Ilvara’s
 lieutenant and lover after the injuries suffered by his
@@ -23,6 +29,9 @@ As Ilvara’s lieutenant, Shoor carries a wand of viscid
 globs, used to capture and restrain prisoners.
 
 ## Jorlan Duskryn
+
+
+<kbd><img src="https://www.scabard.com/user/bretappleby/image/Jorlan_Duskryn.jpg" width="200" height="350" alt="Jorlan." ></kbd>
 
 Jorlan turned a talent for inflicting pain into skill as
 a warrior, and a certain roguish charm into a way to
