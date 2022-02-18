@@ -38,9 +38,13 @@ quaggoth form.
 
 ## Jimjar
 
+<img src="https://static.wikia.nocookie.net/forgottenrealms/images/4/46/Jimjar.png/revision/latest/scale-to-width-down/255?cb=20160922184545" width="200" height="220" alt="Jimjar.">
+
 ## Ront
 
 > Status: :skull: Deceased (killed by the a demon during the initial escape)
+
+<img src="https://static.wikia.nocookie.net/forgottenrealms/images/1/1f/Ront-5e.jpg/revision/latest/scale-to-width-down/191?cb=20170224143821" width="200" height="220" alt="Ront.">
 
 ## Sarith Kzekarit
 
