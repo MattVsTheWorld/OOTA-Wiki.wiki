@@ -1,6 +1,6 @@
 ## Drow
 
-<kbd><img src="https://dnd.dragonmag.com/wp-content/uploads/sites/587/2021/05/qewewretrytuyuy.jpg" width="450" height="250"></kbd>
+<kbd><img src="https://dnd.dragonmag.com/wp-content/uploads/sites/587/2021/05/qewewretrytuyuy.jpg" width="400" height="250"></kbd>
 
 The drow (also night elves or dark elves and a ton of other ridiculous names) are one of the most cruel and well known subraces of elves, primarily dwelling in the Underdark. Very few of them are not evil, and their race is hated by most. 
 
