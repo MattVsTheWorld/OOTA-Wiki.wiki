@@ -39,10 +39,15 @@ Quaggoths, sometimes called deep bears, are humanoid inhabitants of the Underdar
 ***
 
 ## Svirfneblin (Deep gnomes)
+
+<kbd><img src="http://uo-planescape.wikidot.com/local--files/piani/n_rusty_background.jpg" width="150" height="250"></kbd>
+
 Deep Gnomes (Svirfneblin in their own language) are a gnome subrace that lives in the Underdark. While their surface cousins are known for their boundless optimism and cheerful mischief, the svirfneblin are serious and suspicious creatures. They survive in the Underdark by maintaining wariness of others and working hard to keep their underground society secret.
 
 ***
 
 ## Kuo-toa
+
+<kbd><img src="https://media.dnd.wizards.com/styles/second_hubpage_banner/public/images/characters/EN_Monster_Kuo_toa_Header.jpg" width="500" height="200"></kbd>
 
 Kuo-toa, also known as gogglers and men-fish,are a debased, piscine race of warm-blooded and amphibious creatures that dwell in the Underdark. Sinister secrets lurk below the surface of their alien minds, for the kuo-toa are fanatics plagued by mental instability. They see things others cannot and worship gods that don't exist — at least until they believe hard enough.
