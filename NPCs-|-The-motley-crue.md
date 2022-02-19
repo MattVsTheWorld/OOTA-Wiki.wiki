@@ -99,3 +99,9 @@ Stool uses rapport spores to establish telepathic communication with other creat
 
 Twin **deep gnomes**, Topsy and her brother Turvy are originally from Blingdenstone in the Underdark. They were captured by the drow while out gathering
 mushrooms in the tunnels near their home. Like most other svirfneblin, Topsy has a stringy mop of hair while Turvy only has a few tufts of hair atop his otherwise bald head. Topsy is by far the more social of the two. Turvy constantly mumbles and mutters darkly, with Topsy repeating or translating what her brother says.
+
+## Glabbagool
+
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/3/31/Glabbagool-5e.jpg/revision/latest/scale-to-width-down/355?cb=20171231044156" width="150" height="250" alt="Glabbagool." ></kbd>
+
+> Status: :purple_heart: Alive (with the party)
