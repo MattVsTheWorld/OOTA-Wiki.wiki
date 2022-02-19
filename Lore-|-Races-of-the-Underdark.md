@@ -8,6 +8,9 @@ The drow are a vicious species, viewing every other race as beneath them and as 
 ***
 
 ## Derro
+
+<kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/d/dd/Derro_4e.jpg/revision/latest/scale-to-width-down/640?cb=20210725120746" width="400" height="250"></kbd>
+
 The derro are monstrous humanoids resembling thin, small dwarves. They lack both irises and pupils, showing uniformly eery, uniformly pale eyes.
 
 The derro are sloppy, erratic and utterly insane. Their temperament is fickle, and their speech is hard to follow. Any interaction with them reveals unhidden seething hatred towards everything and everyone. 
