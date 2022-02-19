@@ -31,7 +31,7 @@ The gray dwarves are all business, living by a simple but exacting code of law, 
 
 ## Quaggoths
 
-<kbd><img src="https://angrygolem-games.com/wp-content/uploads/2021/05/quaggoth.jpg" width="400" height="250"></kbd>
+<kbd><img src="https://angrygolem-games.com/wp-content/uploads/2021/05/quaggoth.jpg" width="450" height="250"></kbd>
 
 
 Quaggoths, sometimes called deep bears, are humanoid inhabitants of the Underdark. They are tall and bulky, covered in white hair. Vicious creatures, they are not particularly intelligent, but not mindless beasts either.
