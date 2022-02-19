@@ -40,7 +40,7 @@ Quaggoths, sometimes called deep bears, are humanoid inhabitants of the Underdar
 
 ## Svirfneblin (Deep gnomes)
 
-<kbd><img src="http://uo-planescape.wikidot.com/local--files/piani/n_rusty_background.jpg" width="150" height="250"></kbd>
+<kbd><img src="http://lrpc.wdfiles.com/local--files/deep-gnome/Svirfneblin.jpg" width="150" height="250"></kbd>
 
 Deep Gnomes (Svirfneblin in their own language) are a gnome subrace that lives in the Underdark. While their surface cousins are known for their boundless optimism and cheerful mischief, the svirfneblin are serious and suspicious creatures. They survive in the Underdark by maintaining wariness of others and working hard to keep their underground society secret.
 
