@@ -20,6 +20,9 @@ Such a volatile and mercurial mind might have its uses after all...
 ***
 
 ## Duergar
+
+<kbd><img src="https://static.wikia.nocookie.net/incantesimibellibelli/images/f/fa/Duergar.jpg/revision/latest/scale-to-width-down/821?cb=20201226211235&path-prefix=it" width="350" height="250"></kbd>
+
 The duergar, also known as gray dwarves or underdarves, are a subterranean subrace of dwarves. They are industrious and pessimistic, living bleak and brutal lives. However, they find great pride in their difficult lives, viewing their lack of happiness as a great strength.
 
 The gray dwarves are all business, living by a simple but exacting code of law, honor, hard work. They see all non-duergar as lesser creatures, but, though they are ruthless, they are not necessarily cruel; pragmatism drives their every decision.
@@ -27,6 +30,10 @@ The gray dwarves are all business, living by a simple but exacting code of law, 
 ***
 
 ## Quaggoths
+
+<kbd><img src="https://angrygolem-games.com/wp-content/uploads/2021/05/quaggoth.jpg" width="350" height="250"></kbd>
+
+
 Quaggoths, sometimes called deep bears, are humanoid inhabitants of the Underdark. They are tall and bulky, covered in white hair. Vicious creatures, they are not particularly intelligent, but not mindless beasts either.
 
 ***
