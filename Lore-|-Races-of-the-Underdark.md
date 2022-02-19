@@ -1,13 +1,22 @@
 ## Drow
+The drow (also night elves or dark elves and a ton of other ridiculous names) are one of the most cruel and well known subraces of elves, primarily dwelling in the Underdark. Very few of them are not evil, and their race is hated by most. 
 
+The drow are a vicious species, viewing every other race as beneath them and as little more than livestock. Most interactions with them are treated with cold disregard. They maintain a strict chain of command, where lower casts acting as passive-aggressive sycophants towards their superiors. Above all of them stand the priestesses of Lolth, the Queen of Spiders, patron deity of the drow.
 ***
 
 ## Derro
+The derro are monstrous humanoids resembling thin, small dwarves. They lack both irises and pupils, showing uniformly eery, uniformly pale eyes.
+
+The derro are sloppy, erratic and utterly insane. Their temperament is fickle, and their speech is hard to follow. Any interaction with them reveals unhidden seething hatred towards everything and everyone. 
+
+Such a volatile and mercurial mind might have its uses after all...
 
 ***
 
 ## Duergar
 The duergar, also known as gray dwarves or underdarves, are a subterranean subrace of dwarves. They are industrious and pessimistic, living bleak and brutal lives. However, they find great pride in their difficult lives, viewing their lack of happiness as a great strength.
+
+The gray dwarves are all business, living by a simple but exacting code of law, honor, hard work. They see all non-duergar as lesser creatures, but, though they are ruthless, they are not necessarily cruel; pragmatism drives their every decision.
 
 ***
 
