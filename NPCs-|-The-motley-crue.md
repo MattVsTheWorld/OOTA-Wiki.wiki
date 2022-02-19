@@ -105,3 +105,8 @@ mushrooms in the tunnels near their home. Like most other svirfneblin, Topsy has
 <kbd><img src="https://static.wikia.nocookie.net/forgottenrealms/images/3/31/Glabbagool-5e.jpg/revision/latest/scale-to-width-down/355?cb=20171231044156" width="150" height="250" alt="Glabbagool." ></kbd>
 
 > Status: :purple_heart: Alive (with the party)
+
+Glabbagool is a **gelatinous cube** with an unusual feat -- intelligence. It has chosen this name for itself, and speaks with the party through telepathy.
+
+The unfortunate side of Glabbagool is that he is kind of slow, with a speed of merely 15 feet.
+ 
