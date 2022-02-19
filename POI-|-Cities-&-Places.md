@@ -63,3 +63,11 @@ Neverlight Grove is the house of the myconids, and stool. Stool has promised ref
 </p>
 
 The party has not been here yet (as a group). Topsy and Turvy originated from here, but seemed to not want to return.
+
+# Menzoberranzan
+
+<p align="center">
+<img src="https://i.stack.imgur.com/EVvWt.jpg" width=700 height=300>
+</p>
+
+The famed city of the drow.
