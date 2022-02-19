@@ -48,6 +48,6 @@ Deep Gnomes (Svirfneblin in their own language) are a gnome subrace that lives i
 
 ## Kuo-toa
 
-<kbd><img src="https://media.dnd.wizards.com/styles/second_hubpage_banner/public/images/characters/EN_Monster_Kuo_toa_Header.jpg" width="500" height="200"></kbd>
+<kbd><img src="https://media.dnd.wizards.com/styles/second_hubpage_banner/public/images/characters/EN_Monster_Kuo_toa_Header.jpg" width="550" height="200"></kbd>
 
 Kuo-toa, also known as gogglers and men-fish,are a debased, piscine race of warm-blooded and amphibious creatures that dwell in the Underdark. Sinister secrets lurk below the surface of their alien minds, for the kuo-toa are fanatics plagued by mental instability. They see things others cannot and worship gods that don't exist — at least until they believe hard enough.
