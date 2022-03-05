@@ -15,8 +15,6 @@ The derro are monstrous humanoids resembling thin, small dwarves. They lack both
 
 The derro are sloppy, erratic and utterly insane. Their temperament is fickle, and their speech is hard to follow. Any interaction with them reveals unhidden seething hatred towards everything and everyone. 
 
-Such a volatile and mercurial mind might have its uses after all...
-
 ***
 
 ## Duergar
