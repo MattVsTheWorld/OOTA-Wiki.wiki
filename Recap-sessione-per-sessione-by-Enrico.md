@@ -16,6 +16,7 @@
 
 analizziamo assieme il loro ruolo nel party con un diagramma di Venn
 ![Venn diagram 2](https://user-images.githubusercontent.com/101882188/160238115-aaca00f5-0818-4a40-8edd-0e8c5b91678f.jpg)
+
 in breve, la maggior parte dei nostri compagni sono non-cute e likely irrelevant. L'unico npc indiscutibilmente cute ci lascerà nella prossima sessione.
 
 ## I nostri inseguitori:
@@ -29,6 +30,7 @@ in breve, la maggior parte dei nostri compagni sono non-cute e likely irrelevant
 
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/101882188/160237777-f91d4b41-f364-4d0f-b269-6328376a763b.gif)
 
+
 * Vrock e Chasme hanno fatto un bordello combattendo tra loro
 * Gli npc che non piacevano a matteo sono morti
 * Siamo stati a SLOOBLUDOP, città dei Kuo Toa devastata dal Demogorgone (che loro chiamavano Deep Father o LEEEMOGOOGOOO).
@@ -40,7 +42,9 @@ Il capo del villaggio ci ha chiesto di indagare su sua figlia che faceva strani 
 * Stiamo andando a Neverlight Grove (Stool, Sarith e Rumpadump vogliono andare lì)
 
 * Il nostro dm ha descritto l'overall feel come "qualcosa non va nell'underdark"
+
 ![youdontsay](https://user-images.githubusercontent.com/101882188/160237854-cfe8935b-4791-44fe-9201-139b3cdbae32.jpg)
+
 
 ## Cosa è successo durante la sessione:
 * Abbiamo scoperto un simbolo drow !!
@@ -53,4 +57,5 @@ Il capo del villaggio ci ha chiesto di indagare su sua figlia che faceva strani 
 * Abbiamo raggiunto il paese dei ~~balocchi~~ funghi 
 
 ![image](https://user-images.githubusercontent.com/101882188/160238011-6027ca31-6933-4bb7-a320-f0f60660d55e.png)
+
 we better start tolling some insight checks...
