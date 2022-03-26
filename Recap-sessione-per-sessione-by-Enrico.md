@@ -15,7 +15,7 @@
 * Rumpadump - amico di stool talmente irrilevante che non sappiamo neanche che razza è
 
 analizziamo assieme il loro ruolo nel party con un diagramma di Venn
-![Venn diagram 1](https://user-images.githubusercontent.com/101882188/160237555-9bb10ba9-410b-49b4-a631-5e65003899cf.jpg)
+![Venn diagram 2](https://user-images.githubusercontent.com/101882188/160238115-aaca00f5-0818-4a40-8edd-0e8c5b91678f.jpg)
 in breve, la maggior parte dei nostri compagni sono non-cute e likely irrelevant. L'unico npc indiscutibilmente cute ci lascerà nella prossima sessione.
 
 ## I nostri inseguitori:
