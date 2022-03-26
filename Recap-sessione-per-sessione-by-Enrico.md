@@ -44,7 +44,8 @@ Il capo del villaggio ci ha chiesto di indagare su sua figlia che faceva strani 
 
 ## Cosa è successo durante la sessione:
 * Abbiamo scoperto un simbolo drow !!
-![youdontsay](https://user-images.githubusercontent.com/101882188/160237907-632376dd-40c3-461e-81e4-6a8d56d9a182.jpg)
+
+![image](https://user-images.githubusercontent.com/101882188/160238166-c4399fbc-e702-4978-8d2c-e6f27f3c4354.png)
 "Demoni qui avanti"
 --> Nel dubbio, Stiiv ha cominciato a disegnarlo ovunque.
 * Abbiamo ucciso un Vrock e 3 galline abissali. Il vrock era resistente ai danni non magici.
