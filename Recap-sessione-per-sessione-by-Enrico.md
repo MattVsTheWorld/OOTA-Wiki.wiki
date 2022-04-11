@@ -1,3 +1,31 @@
+# 05.04.2022 - Sessione 2
+
+* Sopravvivibilità è una parola
+* Ogni giorno i funghi si trovano attorno ai tumuli per comunicare tra loro quello che è successo durante il giorno.
+* I funghi si organizzano in vari circoli
+
+## I circoli e i funghi
+
+* Basidia e Phylo sono i funghi capi. In passato erano capi di due fazioni diverse che ora sono fuse.
+* Cacciatori: raccattano cadaveri e li trasformano in zombie di The Last of Us mind controllati da funghetti.
+Il capo dei cacciatori è Loobamub - ci ha offerto lavoro (uccidere dei Grick di cui uno grosso e dei cumuli striscianti
+* Esploratori: fanno passeggiate.
+Il capo degli esploratori è Rasharoo.
+* Sporatori: crescono miconidi.
+Il capo degli sporatori è Yrberop.
+* Circolo dei costruttori - provano a costruire cose senza conoscere la densità dei materiali.
+Il leader dei costruttori è Gabside.
+* Circolo dei crescitori - coltivano funghi
+Il leader dei costruttori è Hebopbe.
+* Circolo dei maestri - non si riunisce da qualche giorno perchè stanno tutti preparando una grande festa.
+
+## Questioni di funghi
+
+
+
+
+
+
 # 17.03.2022 - Sessione 1
 
 * Matteo fa presentazioni bellissime
