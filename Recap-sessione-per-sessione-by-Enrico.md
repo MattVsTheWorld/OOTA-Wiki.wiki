@@ -21,7 +21,7 @@ Il leader dei costruttori è Hebopbe.
 
 ## Questioni di funghi
 
-
+I vari gruppi di funghi si sono divisi nella fazione di Philo e la sezione di Basidia
 
 
 
